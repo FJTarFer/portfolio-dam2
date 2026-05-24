@@ -27,28 +27,28 @@ export class PortfolioService {
         title: 'ImperiumFitness',
         description: 'Aplicació multiplataforma per a la gestió d\'un gimnàs. Inclou control d\'estoc, gestió de reserves de classes, botiga online i panell d\'estadístiques per a administradors. Desplegat amb Docker Compose.',
         tags: ['Spring Boot', 'MariaDB', 'JWT', 'Android', 'Docker', 'HTML/CSS/JS'],
-        github: 'https://github.com/FJTarFer/Clase'
+        github: 'https://github.com/FJTarFer/ImperiumFitness'
       },
       {
         badge: 'Projecte en equip',
         title: 'Cantina Grup 2',
         description: 'Aplicació web per a la gestió d\'una cantina escolar. Permet als clients fer comandes, als administradors gestionar plats i comandes, i als usuaris veure l\'historial. Desenvolupat en equip amb Node.js, Express i MySQL.',
         tags: ['Node.js', 'Express', 'MySQL', 'HTML/CSS/JS', 'Cookies'],
-        github: 'https://github.com/FJTarFer/Clase'
+        github: 'https://github.com/FJTarFer/cantina-grup2'
       },
       {
         badge: 'Pràctica Docker',
         title: 'Spring Boot Hello API',
         description: 'API REST mínima amb Spring Boot dockeritzada i desplegada en un servidor remot. Demostra el cicle complet: compilació, creació d\'imatge Docker i desplegament en producció.',
         tags: ['Spring Boot', 'Docker', 'eclipse-temurin:21', 'REST API'],
-        github: 'https://github.com/FJTarFer/Clase'
+        github: 'https://github.com/FJTarFer/spring-boot-hello'
       },
       {
         badge: 'Pràctica Angular',
         title: 'Angular Homes',
         description: 'Aplicació Angular per llistar i filtrar habitatges. Dockeritzada amb Nginx Alpine. Demostra components, serveis injectats, iteració amb @for i desplegament en contenidor.',
         tags: ['Angular', 'TypeScript', 'Nginx', 'Docker', 'json-server'],
-        github: 'https://github.com/FJTarFer/Clase'
+        github: 'https://github.com/FJTarFer/Angular-Homes'
       },
     ];
   }
